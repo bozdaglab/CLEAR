@@ -217,7 +217,7 @@ for u_t, rel, v_t in tqdm(relations, desc = "Relations", unit = "rel"):
                 random_state = 40, #random state
                 strategy = "3-hop"    #  "random" | "3-hop" | "pdf": probability degree distribution of source and destination nodes
             ),
-            total   = 5, #number of folds
+            total   = 10, #number of folds
             desc = f"Folds for {key}", #description
             unit = "fold", #unit
             leave = False #leave
@@ -281,7 +281,7 @@ print("Starting main training loop...")
 train_f1s, train_aucs, train_auprs, train_losses = [], [], [], []
 val_f1s, val_aucs, val_auprs, val_losses = [], [], [], []
 
-for epoch in range(1, 2):
+for epoch in range(1, 100):
 
     # ====== TRAIN PHASE ======
     model.train()
