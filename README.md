@@ -276,5 +276,5 @@ python candidate_drug_ranking.py
 
 ## License
 
-MIT License
+Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)
 
