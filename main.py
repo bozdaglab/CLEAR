@@ -213,9 +213,9 @@ for u_t, rel, v_t in tqdm(relations, desc = "Relations", unit = "rel"):
                 endpoint_counts, #endpoint counts, P_src and P_dst for source and destination nodes
                 G_nx, #networkx graph
                 u_t, rel, v_t, #edge type
-                k = 5, #number of folds
+                k = 10, #number of folds
                 random_state = 40, #random state
-                strategy = "3-hop"    #  "random" | "3-hop" | "pdf": probability degree distribution of source and destination nodes
+                strategy = "random"    #  "random" | "3-hop" | "pdf": probability degree distribution of source and destination nodes
             ),
             total   = 10, #number of folds
             desc = f"Folds for {key}", #description
@@ -281,7 +281,7 @@ print("Starting main training loop...")
 train_f1s, train_aucs, train_auprs, train_losses = [], [], [], []
 val_f1s, val_aucs, val_auprs, val_losses = [], [], [], []
 
-for epoch in range(1, 100):
+for epoch in range(1, 200):
 
     # ====== TRAIN PHASE ======
     model.train()
